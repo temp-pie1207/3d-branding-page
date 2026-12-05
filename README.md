@@ -117,7 +117,7 @@ npx --yes vercel --prod --yes
 
 ## ✦ Author & Contact
 
-**Naman Kashyap**
+**Naman**
 - 🐙 GitHub: [@temp-pie1207](https://github.com/temp-pie1207)
 - 🌐 Echo Portfolio: [naman-portfolio-theta.vercel.app](https://naman-portfolio-theta.vercel.app)
 - 💼 Davies Portfolio: [davies-ten.vercel.app](https://davies-ten.vercel.app)
